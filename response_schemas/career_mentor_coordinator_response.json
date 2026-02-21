@@ -1,0 +1,180 @@
+{
+  "agent_name": "Career Mentor Coordinator",
+  "agent_id": "699961db0fc64800c899badb",
+  "description": "Coordinates all sub-agents, distributes user resume/skills/interest inputs, aggregates results into a unified career report with Resume Score, Skill Gaps, Job Matches, Learning Plan, and Next Steps sections",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "resume_analysis": {
+      "resume_score": "number",
+      "score_breakdown": {
+        "structure_formatting": "number",
+        "content_quality": "number",
+        "keyword_optimization": "number",
+        "impact_achievements": "number",
+        "ats_compatibility": "number"
+      },
+      "strengths": [
+        "string"
+      ],
+      "weaknesses": [
+        "string"
+      ],
+      "improvement_suggestions": [
+        {
+          "category": "string",
+          "suggestion": "string",
+          "example": "string"
+        }
+      ]
+    },
+    "skills_analysis": {
+      "current_skills": [
+        "string"
+      ],
+      "missing_skills": [
+        {
+          "skill": "string",
+          "priority": "string",
+          "relevance": "string"
+        }
+      ],
+      "job_matches": [
+        {
+          "title": "string",
+          "fit_percentage": "number",
+          "rationale": "string",
+          "key_requirements": [
+            "string"
+          ]
+        }
+      ]
+    },
+    "learning_plan": {
+      "courses": [
+        {
+          "title": "string",
+          "provider": "string",
+          "duration": "string",
+          "skill_addressed": "string",
+          "relevance_tag": "string"
+        }
+      ],
+      "roadmap": {
+        "phase_1_30_days": {
+          "title": "string",
+          "milestones": [
+            "string"
+          ]
+        },
+        "phase_2_60_days": {
+          "title": "string",
+          "milestones": [
+            "string"
+          ]
+        },
+        "phase_3_90_days": {
+          "title": "string",
+          "milestones": [
+            "string"
+          ]
+        }
+      },
+      "next_steps": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "resume_analysis": {
+      "resume_score": 0,
+      "score_breakdown": {
+        "structure_formatting": 0,
+        "content_quality": 0,
+        "keyword_optimization": 0,
+        "impact_achievements": 0,
+        "ats_compatibility": 0
+      },
+      "strengths": [
+        "sample string"
+      ],
+      "weaknesses": [
+        "sample string"
+      ],
+      "improvement_suggestions": [
+        {
+          "category": "sample string",
+          "suggestion": "sample string",
+          "example": "sample string"
+        }
+      ]
+    },
+    "skills_analysis": {
+      "current_skills": [
+        "sample string"
+      ],
+      "missing_skills": [
+        {
+          "skill": "sample string",
+          "priority": "sample string",
+          "relevance": "sample string"
+        }
+      ],
+      "job_matches": [
+        {
+          "title": "sample string",
+          "fit_percentage": 0,
+          "rationale": "sample string",
+          "key_requirements": [
+            "sample string"
+          ]
+        }
+      ]
+    },
+    "learning_plan": {
+      "courses": [
+        {
+          "title": "sample string",
+          "provider": "sample string",
+          "duration": "sample string",
+          "skill_addressed": "sample string",
+          "relevance_tag": "sample string"
+        }
+      ],
+      "roadmap": {
+        "phase_1_30_days": {
+          "title": "sample string",
+          "milestones": [
+            "sample string"
+          ]
+        },
+        "phase_2_60_days": {
+          "title": "sample string",
+          "milestones": [
+            "sample string"
+          ]
+        },
+        "phase_3_90_days": {
+          "title": "sample string",
+          "milestones": [
+            "sample string"
+          ]
+        }
+      },
+      "next_steps": [
+        "sample string"
+      ]
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

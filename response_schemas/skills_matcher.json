@@ -1,0 +1,11 @@
+{
+  "agent_name": "Skills & Job Matcher Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "current_skills": ["string"],
+    "missing_skills": [{"skill": "string", "priority": "string", "relevance": "string"}],
+    "job_matches": [{"title": "string", "fit_percentage": "number", "rationale": "string", "key_requirements": ["string"]}]
+  }
+}

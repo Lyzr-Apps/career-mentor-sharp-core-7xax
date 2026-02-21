@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input (Resume, Skills, Career Interest)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Career Mentor Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "resume_analyst",
+      "type": "Agent",
+      "label": "Resume Analyst Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "skills_matcher",
+      "type": "Agent",
+      "label": "Skills & Job Matcher Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "learning_roadmap",
+      "type": "Agent",
+      "label": "Learning Roadmap Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Career Analysis Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "resume_analyst" },
+    { "source": "manager_agent", "target": "skills_matcher" },
+    { "source": "manager_agent", "target": "learning_roadmap" },
+    { "source": "resume_analyst", "target": "output_node" },
+    { "source": "skills_matcher", "target": "output_node" },
+    { "source": "learning_roadmap", "target": "output_node" }
+  ]
+}

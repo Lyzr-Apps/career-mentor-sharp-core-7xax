@@ -1,0 +1,38 @@
+{
+  "agent_name": "Career Mentor Coordinator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["Resume Analyst Agent", "Skills & Job Matcher Agent", "Learning Roadmap Agent"],
+  "schema": {
+    "executive_summary": "string",
+    "resume_analysis": {
+      "resume_score": "number (0-100)",
+      "score_breakdown": {
+        "structure_formatting": "number",
+        "content_quality": "number",
+        "keyword_optimization": "number",
+        "impact_achievements": "number",
+        "ats_compatibility": "number"
+      },
+      "strengths": ["string"],
+      "weaknesses": ["string"],
+      "improvement_suggestions": [{"category": "string", "suggestion": "string", "example": "string"}]
+    },
+    "skills_analysis": {
+      "current_skills": ["string"],
+      "missing_skills": [{"skill": "string", "priority": "string", "relevance": "string"}],
+      "job_matches": [{"title": "string", "fit_percentage": "number", "rationale": "string", "key_requirements": ["string"]}]
+    },
+    "learning_plan": {
+      "courses": [{"title": "string", "provider": "string", "duration": "string", "skill_addressed": "string", "relevance_tag": "string"}],
+      "roadmap": {
+        "phase_1_30_days": {"title": "string", "milestones": ["string"]},
+        "phase_2_60_days": {"title": "string", "milestones": ["string"]},
+        "phase_3_90_days": {"title": "string", "milestones": ["string"]}
+      },
+      "next_steps": ["string"]
+    }
+  }
+}

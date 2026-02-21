@@ -1,0 +1,15 @@
+{
+  "agent_name": "Learning Roadmap Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "courses": [{"title": "string", "provider": "string", "duration": "string", "skill_addressed": "string", "relevance_tag": "string"}],
+    "roadmap": {
+      "phase_1_30_days": {"title": "string", "milestones": ["string"]},
+      "phase_2_60_days": {"title": "string", "milestones": ["string"]},
+      "phase_3_90_days": {"title": "string", "milestones": ["string"]}
+    },
+    "next_steps": ["string"]
+  }
+}

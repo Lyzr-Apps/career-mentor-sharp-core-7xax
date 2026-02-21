@@ -1,0 +1,8 @@
+{
+  "manager_agent_id": "699961db0fc64800c899badb",
+  "sub_agents": {
+    "resume_analyst": "699961be730bbd74d53e8a1e",
+    "skills_matcher": "699961be0ab3a50ca24854b3",
+    "learning_roadmap": "699961be730bbd74d53e8a20"
+  }
+}
